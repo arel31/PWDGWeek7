@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html
+  PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="id" lang="id">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>Reservasi Hotel</title>
+    <style type="text/css">
+      body {
+        margin: 0;
+        font-family: "Poppins", Arial, sans-serif;
+        background: linear-gradient(135deg, #c9e6ff, #f9fbff);
+        color: #333333;
+      }
+
+      h2 {
+        text-align: center;
+        background-color: #0077cc;
+        color: #ffffff;
+        padding: 20px 0;
+        margin: 0 0 40px 0;
+        letter-spacing: 1px;
+        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+      }
+
+      form {
+        width: 90%;
+        max-width: 700px;
+        margin: 0 auto 40px auto;
+        background-color: #ffffff;
+        padding: 30px 40px;
+        border-radius: 15px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        border: 1px solid #e0e0e0;
+      }
+
+      fieldset {
+        border: none;
+        margin-bottom: 25px;
+      }
+
+      legend {
+        font-size: 18px;
+        font-weight: bold;
+        color: #0077cc;
+        margin-bottom: 10px;
+        border-bottom: 2px solid #0077cc;
+        padding-bottom: 5px;
+        display: block;
+      }
+
+      label {
+        display: block;
+        font-weight: 600;
+        margin-top: 12px;
+      }
+
+      input[type="text"],
+      input[type="date"],
+      input[type="number"],
+      select {
+        width: 100%;
+        padding: 10px;
+        margin-top: 5px;
+        border-radius: 8px;
+        border: 1px solid #cccccc;
+        font-size: 14px;
+        box-sizing: border-box;
+        transition: all 0.3s ease;
+      }
+
+      input:focus,
+      select:focus {
+        border-color: #0077cc;
+        box-shadow: 0 0 6px rgba(0, 119, 204, 0.3);
+        outline: none;
+      }
+
+      .radio-group {
+        display: flex;
+        gap: 20px;
+        margin-top: 5px;
+      }
+
+      .radio-group label {
+        font-weight: normal;
+      }
+
+      input[type="radio"] {
+        margin-right: 6px;
+      }
+
+      input[type="submit"] {
+        background-color: #0077cc;
+        color: #ffffff;
+        border: none;
+        padding: 12px;
+        border-radius: 10px;
+        cursor: pointer;
+        font-size: 16px;
+        font-weight: bold;
+        width: 100%;
+        margin-top: 15px;
+        transition: background 0.3s, transform 0.2s;
+      }
+
+      input[type="submit"]:hover {
+        background-color: #005fa3;
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(0, 119, 204, 0.3);
+      }
+
+      footer {
+        text-align: center;
+        font-size: 13px;
+        color: #666666;
+        margin-bottom: 20px;
+      }
+
+      /* Responsif */
+      @media (max-width: 600px) {
+        form {
+          padding: 20px 25px;
+        }
+
+        legend {
+          font-size: 16px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <h2>Formulir Reservasi Hotel</h2>
+
+    <form action="#" method="post">
+      <!-- Data Pribadi -->
+      <fieldset>
+        <legend>Data Pribadi</legend>
+        <label for="nama">Nama Lengkap:</label>
+        <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" />
+
+        <label>Jenis Kelamin:</label>
+        <div class="radio-group">
+          <label><input type="radio" name="jk" value="Laki-laki" />Laki-laki</label>
+          <label><input type="radio" name="jk" value="Perempuan" />Perempuan</label>
+        </div>
+
+        <label for="nohp">Nomor Telepon:</label>
+        <input type="text" id="nohp" name="nohp" placeholder="Contoh: 081234567890" />
+      </fieldset>
+
+      <!-- Data Reservasi -->
+      <fieldset>
+        <legend>Data Reservasi</legend>
+        <label for="checkin">Tanggal Check-In:</label>
+        <input type="date" id="checkin" name="checkin" />
+
+        <label for="checkout">Tanggal Check-Out:</label>
+        <input type="date" id="checkout" name="checkout" />
+
+        <label for="tipe">Tipe Kamar:</label>
+        <select id="tipe" name="tipe">
+          <option value="">-- Pilih Tipe Kamar --</option>
+          <option value="Standard">Standard Room</option>
+          <option value="Deluxe">Deluxe Room</option>
+          <option value="Suite">Suite Room</option>
+        </select>
+
+        <label for="jumlah">Jumlah Kamar:</label>
+        <input type="number" id="jumlah" name="jumlah" min="1" max="10" value="1" />
+      </fieldset>
+
+      <!-- Preferensi -->
+      <fieldset>
+        <legend>Preferensi Tambahan</legend>
+        <label for="permintaan">Permintaan Khusus:</label>
+        <input
+          type="text"
+          id="permintaan"
+          name="permintaan"
+          placeholder="Contoh: Dekat lift, non-smoking room"
+        />
+      </fieldset>
+
+      <input type="submit" value="Kirim Reservasi" />
+    </form>
+
+    <footer>© 2025 Grand Blue Hotel — All Rights Reserved</footer>
+  </body>
+</html>
